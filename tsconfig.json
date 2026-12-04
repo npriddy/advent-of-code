@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    // Node 24 runs .ts directly by stripping types; tsc only type-checks
+    "noEmit": true,
+    "target": "esnext",
+    "module": "nodenext",
+    "erasableSyntaxOnly": true, // flags enum/namespace/param-properties, which Node can't strip
+    "verbatimModuleSyntax": true, // makes you write `import type` for type-only imports
+    "allowImportingTsExtensions": true, // lets you write import "./solution.ts" as Node requires
+    "strict": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "2026/**/*.ts"
+  ]
+}
